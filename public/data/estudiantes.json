@@ -1,0 +1,68 @@
+[
+  {
+    "id": 101,
+    "nombre": "Laura Gómez Pérez",
+    "codigo": "20231045",
+    "programa": "Ingeniería de Sistemas",
+    "semestre": 6,
+    "asignatura": "Desarrollo Web",
+    "promedio": 4.3,
+    "asistencia": 94,
+    "estado": "Aprobado"
+  },
+  {
+    "id": 102,
+    "nombre": "Andrés Felipe Ruiz",
+    "codigo": "20231088",
+    "programa": "Ingeniería Civil",
+    "semestre": 4,
+    "asignatura": "Cálculo Vectorial",
+    "promedio": 2.8,
+    "asistencia": 76,
+    "estado": "En riesgo"
+  },
+  {
+    "id": 103,
+    "nombre": "Valentina Cárdenas Mora",
+    "codigo": "20222014",
+    "programa": "Ingeniería de Sistemas",
+    "semestre": 8,
+    "asignatura": "Sistemas Operativos",
+    "promedio": 4.1,
+    "asistencia": 90,
+    "estado": "Aprobado"
+  },
+  {
+    "id": 104,
+    "nombre": "Mateo Navarro Quintero",
+    "codigo": "20241019",
+    "programa": "Administración",
+    "semestre": 2,
+    "asignatura": "Contabilidad General",
+    "promedio": 3.6,
+    "asistencia": 85,
+    "estado": "Aprobado"
+  },
+  {
+    "id": 105,
+    "nombre": "Camila Andrea Soto",
+    "codigo": "20231099",
+    "programa": "Ingeniería Civil",
+    "semestre": 6,
+    "asignatura": "Estática",
+    "promedio": 2.6,
+    "asistencia": 71,
+    "estado": "En riesgo"
+  },
+  {
+    "id": 106,
+    "nombre": "Diego Alejandro Ortiz",
+    "codigo": "20232052",
+    "programa": "Ingeniería de Sistemas",
+    "semestre": 4,
+    "asignatura": "Estructuras de Datos",
+    "promedio": 3.9,
+    "asistencia": 88,
+    "estado": "Aprobado"
+  }
+]
