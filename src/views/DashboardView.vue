@@ -7,12 +7,12 @@ import StudentTable from '../components/StudentTable.vue'
 import StudentModal from '../components/StudentModal.vue'
 import StatusState from '../components/StatusState.vue'
 
-// Estados principales de datos y asincronía
+// Estados principales
 const estudiantes = ref([])
 const cargando = ref(true)
 const error = ref('')
 
-// Estados reactivos de filtros y ordenamiento
+//filtros y orden
 const busqueda = ref('')
 const programaSeleccionado = ref('')
 const semestreSeleccionado = ref('')
@@ -20,7 +20,7 @@ const estadoSeleccionado = ref('')
 const ordenCampo = ref('nombre')
 const ordenAsc = ref(true)
 
-// Estado para modal de detalle
+
 const estudianteSeleccionado = ref(null)
 
 async function cargarDatos(opciones = {}) {
@@ -36,7 +36,7 @@ async function cargarDatos(opciones = {}) {
   }
 }
 
-// Ciclo de vida: cargar datos automáticamente al montar la vista
+// Ciclo de vida
 onMounted(() => {
   cargarDatos()
 })
@@ -50,7 +50,7 @@ const semestresDisponibles = computed(() =>
   [...new Set(estudiantes.value.map((e) => e.semestre))].sort((a, b) => a - b)
 )
 
-// Filtrado y ordenamiento reactivo
+// Filtrado y ordenamiento 
 const estudiantesFiltrados = computed(() => {
   const texto = busqueda.value.trim().toLowerCase()
 
