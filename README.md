@@ -1,10 +1,10 @@
 # Dashboard Académico — Vue 3 + Vite
 
-Aplicación web front-end desarrollada para el examen final de **Desarrollo de Aplicaciones Web y Sistemas Operativos** (Universidad Francisco de Paula Santander Ocaña).
+Aplicación web front-end desarrollada para el examen final de Desarrollo de Aplicaciones Web y Sistemas Operativos
 
-## Descripción funcional
+## Descripción
 
-El proyecto implementa un **Dashboard Académico** interactivo que consume de forma asíncrona un conjunto de datos académicos en formato JSON (`public/data/estudiantes.json`) y presenta indicadores clave y registros estudiantiles de manera reactiva.
+En el proyecto implementamos un dashboard interactivo, en el que se usan de forma asíncrona los datos académicos integrados en un archivo JSON presentando indicadores clave y registros estudiantiles de manera responsiva.
 
 ### Funcionalidades principales
 - **Tarjetas de indicadores (KPIs) reactivas:** muestran total de estudiantes visibles, promedio general, asistencia media, tasa de aprobación y cantidad de estudiantes en riesgo académico; se recalculan automáticamente al aplicar filtros.
@@ -25,9 +25,6 @@ El proyecto implementa un **Dashboard Académico** interactivo que consume de fo
 - **HTML5 semántico y CSS3** (CSS Grid, Flexbox y variables CSS)
 - **JSON** como modelo de datos
 
-## Estructura del proyecto
-
-```text
 dashboard-academico/
 ├── public/
 │   └── data/
@@ -62,7 +59,7 @@ dashboard-academico/
 ### Pasos
 1. Clonar o descomprimir el repositorio:
    ```bash
-   git clone <URL-DE-TU-REPOSITORIO>
+   git clone https://github.com/Ing-Rodriguez/DAWSO.git
    cd dashboard-academico
    ```
 2. Instalar dependencias:
@@ -81,8 +78,8 @@ npm run build
 ```
 
 ## Despliegue y repositorio
-- **Repositorio Git:** `[Pegar aquí el enlace de GitHub]`
-- **Enlace de despliegue:** `[Pegar aquí la URL de Vercel o Netlify]`
+- **Repositorio Git:** `https://github.com/Ing-Rodriguez/DAWSO.git`
+- **Enlace de despliegue:** `https://dawso.netlify.app/`
 
 ## Autores
 - Juan David Rodríguez Cristo 0192747
